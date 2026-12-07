@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周新游推荐 — 2026年12月7日</title>
+<style>
+:root{
+  --bg:#0d0d14; --card:#16161f; --text:#e8e8ee; --sub:#a6a6b8;
+  --accent:#ffa502; --accent2:#ff4757; --green:#2ed573; --teal:#00cec9;
+  --pink:#ff6b81; --border:#252530;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--teal);text-decoration:none;transition:color .2s}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+.top-nav{position:sticky;top:0;z-index:100;background:rgba(13,13,20,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.06);padding:14px 0}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:0 28px}
+.nav-logo{font-weight:700;font-size:1.1em;color:var(--text);white-space:nowrap}
+.nav-logo span{color:var(--accent)}
+.nav-links{display:flex;gap:6px;flex-wrap:wrap}
+.nav-links a{padding:6px 16px;border-radius:20px;font-size:.88em;color:var(--sub);transition:all .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{background:rgba(255,255,255,.08);color:var(--text)}
+.nav-links a:focus-visible{outline:2px solid var(--accent)}
+
+.container{max-width:1200px;margin:0 auto;padding:0 28px}
+
+.page-header{text-align:center;padding:48px 0 24px}
+.page-header h1{font-size:2em;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.page-header .date{color:var(--sub);font-size:.92em;margin-top:8px}
+.page-header .desc{color:var(--sub);font-size:.85em;margin-top:4px;max-width:640px;margin-inline:auto}
+.page-header .legend{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:.75em;color:var(--sub)}
+.legend-item{display:flex;align-items:center;gap:5px}
+.legend-dot{width:8px;height:8px;border-radius:50%}
+
+.notice{background:rgba(255,165,2,.08);border:1px solid rgba(255,165,2,.25);border-radius:12px;padding:14px 20px;margin:20px 0 4px;font-size:.86em;color:#d8d8e2;line-height:1.7}
+.notice b{color:var(--accent)}
+
+.section{margin:36px 0;scroll-margin-top:70px}
+.section-title{font-size:1.45em;font-weight:700;margin-bottom:6px;padding-bottom:10px;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:10px;scroll-margin-top:70px}
+.section-title .icon{font-size:1.3em}
+.section-sub{color:var(--sub);font-size:.85em;margin-bottom:18px}
+.sub-title{font-size:1.02em;font-weight:700;color:var(--text);margin:22px 0 12px;padding-left:10px;border-left:3px solid var(--accent);line-height:1.3}
+
+.game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:18px;margin-bottom:10px}
+.game-card{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--border);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+.game-card:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+
+.card-img{width:100%;height:200px;object-fit:cover;background:linear-gradient(135deg,#1a1a2e,#2a1a3e);display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:.8em;position:relative;flex-shrink:0}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-img-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1e1e30,#2e1e40);color:var(--sub);font-size:.82em;text-align:center;padding:10px}
+
+.card-body{padding:18px 22px 22px;flex:1;display:flex;flex-direction:column}
+.card-title{font-size:1.18em;font-weight:700;margin-bottom:12px;line-height:1.3;letter-spacing:.01em}
+.card-title .cn{color:var(--accent);font-weight:700}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.card-tag{display:inline-flex;align-items:center;gap:3px;padding:3px 10px;border:1px solid var(--border);border-radius:6px;font-size:.74em;color:var(--sub);background:rgba(255,255,255,.02);line-height:1.4}
+.card-tag.platform{color:var(--text);font-weight:500}
+.card-tag.new{border-color:rgba(46,213,115,.4);color:var(--green);background:rgba(46,213,115,.08)}
+.card-tag.ea{border-color:rgba(0,206,201,.4);color:var(--teal);background:rgba(0,206,201,.08)}
+.card-studio{padding:4px 10px;background:rgba(255,255,255,.04);border-radius:6px;font-size:.76em;color:var(--sub);margin-bottom:12px;display:inline-flex;align-items:center;align-self:flex-start}
+.card-desc{font-size:.92em;line-height:1.7;color:#c2c2cc;margin-bottom:16px}
+
+.card-indices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;padding-top:12px;border-top:1px solid var(--border)}
+.card-indices.one{grid-template-columns:1fr}
+.card-index{display:flex;flex-direction:column;gap:5px}
+.card-index .label{font-size:.72em;color:#b4b4c4;letter-spacing:.5px}
+.card-index .val{font-size:1.4em;font-weight:800;line-height:1.1}
+.card-index .bar{height:4px;border-radius:2px;transition:width .6s ease}
+
+.bar-heat{background:linear-gradient(90deg,#ffa502,#ff4757)}
+.bar-s5{background:var(--green)}
+.bar-s4{background:var(--teal)}
+.bar-s3{background:var(--accent)}
+.bar-s2{background:var(--sub)}
+.bar-s1{background:var(--pink)}
+
+.rating-stars{font-size:1.05em;letter-spacing:1px}
+.rating-text{font-size:.78em;margin-left:4px;font-weight:600}
+
+.card-link{display:inline-flex;align-items:center;gap:4px;font-size:.82em;color:var(--teal);margin-top:auto;padding-top:8px;transition:color .2s}
+.card-link:hover{color:var(--accent)}
+.card-link svg{width:14px;height:14px}
+
+.back2top{position:fixed;bottom:28px;right:28px;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--border);color:var(--sub);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.3em;transition:all .3s;opacity:0;pointer-events:none;z-index:99}
+.back2top.show{opacity:1;pointer-events:auto}
+.back2top:hover{background:rgba(255,255,255,.1);color:var(--text)}
+.back2top:focus-visible{outline:2px solid var(--accent)}
+
+.page-footer{text-align:center;padding:40px 0 28px;color:var(--sub);font-size:.78em;border-top:1px solid var(--border);margin-top:40px}
+.page-footer a{color:var(--sub)}
+
+.top10-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.top10-item{display:flex;gap:14px;padding:14px 18px;background:var(--card);border-radius:12px;border:1px solid var(--border);align-items:center}
+.top10-rank{font-size:1.8em;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;min-width:40px;text-align:center}
+.top10-info{flex:1}
+.top10-name{font-weight:700;font-size:.95em}
+.top10-name a{color:var(--text)}
+.top10-name a:hover{color:var(--accent)}
+.top10-meta{font-size:.75em;color:var(--sub);margin-top:2px}
+.top10-heat{font-size:.92em;font-weight:700;color:var(--accent2)}
+
+@media(max-width:768px){
+  .game-grid{grid-template-columns:1fr}
+  .top10-grid{grid-template-columns:1fr}
+  .nav-links{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+  .nav-links a{flex-shrink:0}
+  .page-header h1{font-size:1.5em}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}
+
+.card-title .en{color:var(--sub);font-size:.72em;font-weight:500;margin-left:3px;letter-spacing:0}
+</style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="nav-inner">
+    <div class="nav-logo">🎮 <span>每周新游推荐</span></div>
+    <div class="nav-links">
+      <a href="#sec-pc" class="active">PC / 主机</a>
+      <a href="#sec-mobile">手游</a>
+      <a href="#sec-upcoming">下周及近期</a>
+      <a href="#sec-top10">年末最受期待 TOP10</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+<header class="page-header">
+  <h1>每周新游推荐</h1>
+  <div class="date">2026年12月7日 · 第24期</div>
+  <div class="desc">覆盖 PC (Steam)、主机 (Switch 2 / PS5 / Xbox) 与手游 (iOS / Android) 全平台新游动态</div>
+  <div class="legend">
+    <span class="legend-item"><span class="legend-dot" style="background:var(--accent)"></span> 热度指数 0–100</span>
+    <span class="legend-item"><span class="legend-dot" style="background:var(--green)"></span> 推荐评级 ★ 1–5</span>
+    <span class="legend-item"><span style="color:var(--accent)">🆕</span> 新上线</span>
+    <span class="legend-item"><span style="color:var(--teal)">⏳</span> 即将上线 / 抢先体验</span>
+  </div>
+</header>
+
+<div class="notice">
+  📌 <b>本期说明</b>：回顾 <b>12月1日 – 12月6日</b> 上线的新游（PC/主机 13 款、手游 3 款），并整理 <b>12月7日起</b> 的重点待上线与预约作品（PC/主机 9 款、手游 9 款）。热度指数依据媒体曝光、搜索热度、商店愿望单与预约量综合给出（0–100）；推荐评级仅授予<b>已正式上线</b>的作品，<b>待上线与预约期作品不给评级</b>。口碑数据来自 Metacritic、OpenCritic、Steam 商店页、TapTap 评分与厂商公告——未做主观臆测，聚合站仍显示 tbd 或样本不足的作品一律如实标注，不编造分数。中文名以 Steam 简体中文商店页 <code>apphub_AppName</code> 为准（无官方中文名保持英文）。<b>本周为 12 月首发密集周</b>：PC 端由《战锤40K：战争黎明4》（OC 85，系列时隔近十年正统续作）、《雷曼：传奇再叙》（OC 85）、《勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉》（系列首登 PS）、《神偷：黑暗计划 重制版》（MC 86）领衔，另有 XGP 首发《Hela：鼠鼠奇旅》与《怪物猎人：荒野》Switch 2 版。手游端米哈游《星布谷地》（12/4 全球上线，下载 222 万，但 TapTap 评分仅 6.4、口碑两极）与《拉尼亚》（12/5 公测，不抽卡）正面登场。接下来《进击的巨人３》《雷顿教授与蒸汽新世界》（均 12/9）、《流放之路2》1.0（12/11 脱离 EA 转免费）、《白银之城》（12/14）与手游《异人之下》（12/17，预约破 4700 万）接棒。<b>日期纠偏</b>：进击的巨人3 与雷顿教授以 Steam 简中页 12/9 为准（部分媒体口径 12/10）；异人之下 TapTap 官方页已更新为 12/17。
+</div>
+
+<!-- ===== PC / 主机 已上线 ===== -->
+<section class="section" id="sec-pc">
+  <h2 class="section-title"><span class="icon">🖥️</span> PC / 主机 — 已上线新游</h2>
+  <p class="section-sub">12月1日 – 12月6日 · 共 13 款 · 按重要程度排序</p>
+  <div class="game-grid">
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/dawn_of_war4.jpg" alt="Warhammer 40,000: Dawn of War IV" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Warhammer 40,000: Dawn of War IV</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Warhammer 40,000: Dawn of War IV</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/3</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">本周头牌，也是 12 月最受期待的全新作：KING Art 开发、Deep Silver 发行的经典 RTS《战争黎明》系列时隔近十年正统续作，12/3 登陆 Steam（$59.99，指挥官版 $89.99 于 11/30 提前解锁）。回归基地建造 RTS 根基，指挥四大阵营（机械教首次登场），70+ 任务战役 + Last Stand / 遭遇战 / 多人对战。原定 9/17 发售，延期约两个半月用于修复 Bug 与性能优化。Steam 简中页无官方中文名，标题保持英文。OpenCritic 顶尖评论均分 85（与《雷曼：传奇再叙》并列本周最高），Metacritic 评「普遍好评」，媒体口碑扎实，给推荐。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">86</div><div class="bar bar-heat" style="width:86%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--teal)"><span class="rating-stars">★★★★☆</span><span class="rating-text">4/5 推荐</span></div><div class="bar bar-s4" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/2272360/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/rayman_retold.jpg" alt="雷曼：传奇再叙" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">雷曼：传奇再叙</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">雷曼：传奇再叙</span><span class="en">（Rayman Legends Retold）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX / Switch 2</span> <span class="card-tag">12/3</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">育碧蒙特利尔 / 米兰打造的 2013 年横版平台神作重制版，12/3 全平台发售（$39.99）。全新视觉、重述剧情、全新音乐关卡与第六个世界，支持最多 4 人本地合作，并收录《雷曼：起源 增强版》。原定 10/1 发售、游戏已压盘后仍延期至 12/3 打磨细节。OpenCritic 顶尖评论均分 85，为本周口碑并列最高，适合年末合家欢，给推荐。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">80</div><div class="bar bar-heat" style="width:80%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--teal)"><span class="rating-stars">★★★★☆</span><span class="rating-text">4/5 推荐</span></div><div class="bar bar-s4" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/4084710/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/dq_monsters.jpg" alt="勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉</span><span class="en">（Dragon Quest Monsters: The Withered World）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX / Switch 2 / Switch</span> <span class="card-tag">12/3</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">Square Enix 与 TOSE 的怪物收集养成 RPG 新作，12/3 全平台同步发售（标准版 $59.99，豪华版 $94.99 含 48 小时抢先）。玩家扮演驯兽师碧安卡与芙萝拉，收服、培养并合成《勇者斗恶龙》系列怪物。这是该系列数十年来首次登陆 PlayStation 平台，意义特殊。Steam 简中页有官方全名。OpenCritic 顶尖评论均分 74，评价中上，给推荐。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">78</div><div class="bar bar-heat" style="width:78%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--teal)"><span class="rating-stars">★★★★☆</span><span class="rating-text">4/5 推荐</span></div><div class="bar bar-s4" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/3681610/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/thief_remastered.jpg" alt="Thief: The Dark Project Remastered" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Thief: The Dark Project Remastered</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Thief: The Dark Project Remastered</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX / Switch 2 / Switch</span> <span class="card-tag">12/3</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">Nightdive Studios 用 KEX 引擎重制 Looking Glass Studios 1998 年开山级潜行经典，12/3 全平台发售（$29.99）。扮演神偷加勒特，以潜行与暗影而非正面战斗完成任务，收录《Thief Gold》的追加关卡与更新，含 3 档难度。作为「第一人称潜行」鼻祖的现代化复刻，Metacritic 86 分、OpenCritic 均分 80，口碑优秀，给推荐。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">72</div><div class="bar bar-heat" style="width:72%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--teal)"><span class="rating-stars">★★★★☆</span><span class="rating-text">4/5 推荐</span></div><div class="bar bar-s4" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/4200960/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/hela.jpg" alt="Hela：鼠鼠奇旅" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Hela：鼠鼠奇旅</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">Hela：鼠鼠奇旅</span><span class="en">（Hela: of Mice &amp; Magic）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX / Switch 2</span> <span class="card-tag">12/1</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">出自《 unravel》团队的温馨 3D 合作冒险，12/1 登陆 Steam / PS5 / Xbox / Switch 2（$29.99，首发加入 Xbox Game Pass）。化身一只小老鼠，探索取材于瑞典北部自然风光的奇幻世界、解开谜题，支持单人、本地双人分屏与最多 4 人在线合作。发售前 Steam 愿望单破 100 万。OpenCritic 均分 78，口碑良好，给推荐。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">68</div><div class="bar bar-heat" style="width:68%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--teal)"><span class="rating-stars">★★★★☆</span><span class="rating-text">4/5 推荐</span></div><div class="bar bar-s4" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/3161310/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/mhw_switch2.jpg" alt="怪物猎人：荒野" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">怪物猎人：荒野</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">怪物猎人：荒野</span><span class="en">（Monster Hunter Wilds）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">Switch 2（移植）</span> <span class="card-tag">12/4</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">卡普空《怪物猎人：荒野》登陆 Switch 2，12/4 发售（$39.99），系列首次实现真正的跨平台。这是 2025/2 已发售作品的主机新版本移植，非全新作；Omenc 版评价样本不足暂未形成聚合均分。以 4 星给到这款开放世界狩猎大作的掌机新形态，具体口碑待更多评测。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">66</div><div class="bar bar-heat" style="width:66%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--teal)"><span class="rating-stars">★★★★☆</span><span class="rating-text">4/5 推荐</span></div><div class="bar bar-s4" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://www.nintendo.com/us/store/products/monster-hunter-wilds-switch-2/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Nintendo 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/cry_melight.jpg" alt="恸哭幽光" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">恸哭幽光</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">恸哭幽光</span><span class="en">（CRYMELIGHT）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/1</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">以死后世界为背景的 Rogue 动作游戏，12/1 登陆 Steam 并支持简体中文。讲述少女们与自身罪孽抗争、为自由而战的故事，融合类 Rogue 构筑与剧情驱动。上期曾以「即将推出」列出，本期已正式上线，给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">52</div><div class="bar bar-heat" style="width:52%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/3891160/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/hunger.jpg" alt="HUNGER" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">HUNGER</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">HUNGER</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/3</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">12/3 登陆 Steam 的 PC 新作。Steam 简中页无官方中文名，标题保持英文。聚合站评分样本较少，如实标注，给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">46</div><div class="bar bar-heat" style="width:46%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/1752080/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/book_nook.jpg" alt="Book Nook" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Book Nook</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Book Nook</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/1</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">Malapata Studio 的治愈系 3D 拼装解谜，12/1 登陆 Steam 并支持简体中文。一步步拼出迷你场景、摆放家具与装饰道具，无计时器与压力，享受细节归位的踏实感。适合放松向玩家，给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">44</div><div class="bar bar-heat" style="width:44%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/4414620/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/pistol_cat.jpg" alt="Pistol Cat" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Pistol Cat</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Pistol Cat</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/1</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">「像《动物森友会》但超级沙雕」的物理沙盒，12/1 登陆 Steam 并支持简体中文。扮演全副武装的猫，探索温馨又混乱的开放世界海岛小镇，收集道具、种田、做任务、解锁升级，一切靠物理引擎驱动。给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">43</div><div class="bar bar-heat" style="width:43%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/4701810/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/killdozer.jpg" alt="KILLDOZER SIMULATOR" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">KILLDOZER SIMULATOR</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">KILLDOZER SIMULATOR</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/1</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">12/1 登陆 Steam 并支持简体中文的俯视角破坏类 Roguelite。推平宿怨清单上的每一栋建筑，加油站与丙烷罐会炸飞前来阻止的义警、警察与士兵，局间用新装甲枪械改装你的 Killdozer。给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">41</div><div class="bar bar-heat" style="width:41%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/2849750/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/scrapscrap.jpg" alt="SCRAPSCRAP" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">SCRAPSCRAP</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">SCRAPSCRAP</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/1</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">12/1 登陆 Steam 并支持简体中文的物理增量模拟：扮演被留下清理人类垃圾的孤独机器人，将垃圾拆解、回收再造为工具与升级，堆起垃圾让地球重焕生机。给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">39</div><div class="bar bar-heat" style="width:39%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/5279840/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/room_movers.jpg" alt="Room Movers" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Room Movers</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Room Movers</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/4</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">12/4 登陆 Steam 并支持简体中文的双人合作休闲游戏。一起拆箱、布置微缩模型风格的工作场景，没有网格、分数与计时器，只有你、朋友与渐渐有了模样的房间。给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">38</div><div class="bar bar-heat" style="width:38%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/5208930/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 手游 已上线 ===== -->
+<section class="section" id="sec-mobile">
+  <h2 class="section-title"><span class="icon">📱</span> 手游 — 已上线新游</h2>
+  <p class="section-sub">12月1日 – 12月6日 · 共 3 款 · 按重要程度排序</p>
+  <div class="game-grid">
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_star_butfly.jpg" alt="星布谷地" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">星布谷地</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">星布谷地</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android / PC</span> <span class="card-tag">12/4</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">米哈游自主研发的生活模拟游戏，12/4 全球上线（免费开玩）。玩家拥有一颗属于自己的星球，自由搭建家园、探索星海、与毛茸茸的友邻缔结友谊，主打种田、钓鱼、赶海、收集图鉴与多人社交。上线即登顶 TapTap 下载榜，关注 272 万、下载 222 万；但 TapTap 评分仅 6.4（近期 6.0），玩家集中吐槽剧情不可跳过、操作卡顿、锁 30 帧与抽卡重复，口碑两极。热度极高但口碑平淡，给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">90</div><div class="bar bar-heat" style="width:90%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/776320" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_lania.jpg" alt="拉尼亚" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">拉尼亚</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">拉尼亚</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android / PC</span> <span class="card-tag">12/5</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">广州鬼马网络出品、原《奥拉星2》制作人团队打造的 3V3 策略回合制手游，12/5 公测（安卓 / iOS / PC 三端互通）。以荒诞都市「拉尼亚城」为背景，最大特色是不抽卡——角色（墟灵）可通过战斗与探索免费收集。TapTap 评分 7.8，关注 20 万，给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">70</div><div class="bar bar-heat" style="width:70%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/836285" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_taigu_zhuyao.jpg" alt="太古诛妖传" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">太古诛妖传</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">太古诛妖传</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android</span> <span class="card-tag">12/4</span> <span class="card-tag new">🆕 新上线</span>
+        </div>
+        <div class="card-desc">广州游星出品的仙侠 MMORPG，12/4 首发上线。玩家从云天宗出发，选择四大远古传承职业，修炼功法、收服仙灵、降妖除魔。TapTap 评分 9.3（280 条评价），开局口碑不俗，给值得关注。</div>
+        <div class="card-indices"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">58</div><div class="bar bar-heat" style="width:58%"></div></div><div class="card-index"><div class="label">推荐评级</div><div class="val" style="color:var(--accent)"><span class="rating-stars">★★★☆☆</span><span class="rating-text">3/5 值得关注</span></div><div class="bar bar-s3" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/885632" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 待上线 ===== -->
+<section class="section" id="sec-upcoming">
+  <h2 class="section-title"><span class="icon">⏳</span> 下周及近期 — 待上线 / 预约</h2>
+  <p class="section-sub">12月7日起 · PC/主机 9 款 + 手游 9 款 · 按上线日期与期待度排序 · 全部展开</p>
+
+  <h3 class="sub-title">PC / 主机</h3>
+  <div class="game-grid">
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/aot3.jpg" alt="进击的巨人３" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">进击的巨人３</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">进击的巨人３</span><span class="en">（Attack on Titan 3）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX / Switch 2</span> <span class="card-tag">12/9</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">改编自人气动漫《进击的巨人》的 3D 动作游戏第三部，Steam 简中页定档 12/9（数字豪华版提前 72 小时解锁），登陆 PC / PS5 / Xbox Series / Switch 2。Steam 简中名《进击的巨人３》。部分媒体口径为 12/10，以官方商店页 12/9 为准。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">84</div><div class="bar bar-heat" style="width:84%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/2916700/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/professor_layton.jpg" alt="雷顿教授与蒸汽新世界" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">雷顿教授与蒸汽新世界</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">雷顿教授与蒸汽新世界</span><span class="en">（Professor Layton and the New World of Steam）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / Switch / Switch 2</span> <span class="card-tag">12/9</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">LEVEL-5 经典益智冒险《雷顿教授》系列新作，Steam 简中页定档 12/9（日本时间 12/10，故美国商店显示 12/9 晚），登陆 PC / PS5 / Switch / Switch 2。系列标志性的谜题 + 剧情冒险回归。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">80</div><div class="bar bar-heat" style="width:80%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/3384600/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/poe2.jpg" alt="Path of Exile 2" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Path of Exile 2</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Path of Exile 2</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX</span> <span class="card-tag">12/11</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">Grinding Gear Games 的暗黑 ARPG 续作，12/11 正式脱离抢先体验、发布 1.0 并转为免费游玩（PC / PS5 / Xbox Series），此前 EA 版 Steam 简中页无官方中文名。历经长期 EA 打磨后迎来正式版，是 12 月中旬动作 RPG 玩家的重点。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">78</div><div class="bar bar-heat" style="width:78%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/2694490/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/guns_of_eschaton.jpg" alt="末世神枪" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">末世神枪</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">末世神枪</span><span class="en">（Guns of Eschaton）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX</span> <span class="card-tag">12/8</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">12/8 登陆 PC / PS5 / Xbox Series 的射击新作，Steam 简中名《末世神枪》。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">58</div><div class="bar bar-heat" style="width:58%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/3734220/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/stage_tour.jpg" alt="STAGE TOUR" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">STAGE TOUR</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">STAGE TOUR</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX / Switch 2</span> <span class="card-tag">12/10</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">RedOctane 的音乐演出题材新作，12/10 登陆 PC / PS5 / Xbox Series / Switch 2。Steam 简中页无官方中文名，标题保持英文。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">55</div><div class="bar bar-heat" style="width:55%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/4452700/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/no_ghosts_grand.jpg" alt="There Are No Ghosts at the Grand" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">There Are No Ghosts at the Grand</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">There Are No Ghosts at the Grand</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC</span> <span class="card-tag">12/16</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">12/16 登陆 PC 的探索冒险新作，Steam 简中页当前显示「即将推出」，以官方日期 12/16 为准。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">52</div><div class="bar bar-heat" style="width:52%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/3725190/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/silver_palace.jpg" alt="白银之城" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">白银之城</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">白银之城</span><span class="en">（Silver Palace）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5</span> <span class="card-tag">12/14</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">乐元素旗下「疑案」题材开放世界 ARPG，全球公测定档 12/14（PS5 / PC / 移动端）。维多利亚风格的都市疑案世界，玩家扮演侦探揭开层层谜团。TapTap 预约榜 currently 第 1、评分 8.5，预约热度极高。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">82</div><div class="bar bar-heat" style="width:82%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/754910" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/riders_switch2.jpg" alt="极限国度" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">极限国度</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title"><span class="cn">极限国度</span><span class="en">（Riders Republic）</span></div>
+        <div class="card-tags">
+          <span class="card-tag platform">Switch 2（移植）</span> <span class="card-tag">12/9</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">育碧《极限国度》登陆 Switch 2，12/9 发售，同日全平台新增离线游玩模式。此为 2023 年旧作的主机新版本移植，非全新作。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">50</div><div class="bar bar-heat" style="width:50%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/2290180/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/dark_mass.jpg" alt="Dark Mass" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">Dark Mass</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Dark Mass</div>
+        <div class="card-tags">
+          <span class="card-tag platform">PC / PS5 / XSX</span> <span class="card-tag">Q4 2026</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">Steam 简中页显示「即将推出」、媒体口径为 2026 年第四季度的射击新作。具体日期未正式定档，待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">44</div><div class="bar bar-heat" style="width:44%"></div></div></div>
+        <a class="card-link" href="https://store.steampowered.com/app/1879940/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          Steam 商店页
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sub-title">手游 / 移动端</h3>
+  <div class="game-grid">
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_yiren_zhixia.jpg" alt="异人之下" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">异人之下</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">异人之下</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android / PC</span> <span class="card-tag">12/17</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">腾讯魔方工作室群改编自国漫《一人之下》的 3D 格斗竞技手游，TapTap 官方页日期更新为 12/17 上线（此前口径为 12 月）。预约破 4700 万，为本期手游期待榜头部。TapTap 评分 7.8。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">92</div><div class="bar bar-heat" style="width:92%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/730674" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_wuliuqi.jpg" alt="伍六七：暗影交锋" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">伍六七：暗影交锋</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">伍六七：暗影交锋</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android</span> <span class="card-tag">12/9</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">改编自人气国漫《刺客伍六七》的动作手游，12/9 首发。TapTap 预约榜前列、评分 9.2，粉丝期待度高。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">76</div><div class="bar bar-heat" style="width:76%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/730107" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_duo_hun.jpg" alt="夺魂" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">夺魂</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">夺魂</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android</span> <span class="card-tag">12/10</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">勾陈一工作室的民俗悬疑解谜手游，12/10 上午 10 点 TapTap 首发。以会生长、有情绪的纸扎为题材，玩家扮演外乡人揭开小镇秘辛。TapTap 评分 9.8、关注 2 万。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">64</div><div class="bar bar-heat" style="width:64%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/988163" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_zhenhun_jie.jpg" alt="镇魂街王者归来" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">镇魂街王者归来</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">镇魂街王者归来</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android</span> <span class="card-tag">12/11</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">改编自国漫《镇魂街》的手游新作，12/11 首发。TapTap 预约榜前列、评分 8.8。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">60</div><div class="bar bar-heat" style="width:60%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/792753" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_bu_wanquan_ranshao.jpg" alt="不完全燃烧" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">不完全燃烧</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">不完全燃烧</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android / PC</span> <span class="card-tag">待定</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">二次元 ARPG + 多人联机新作，TapTap 预约榜第 3、评分 9.3，官方上线日期待定。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">66</div><div class="bar bar-heat" style="width:66%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/1077735" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_huakai.jpg" alt="花开时见你" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">花开时见你</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">花开时见你</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android</span> <span class="card-tag">12/22</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">12/22 首发的新作，TapTap 预约榜前列、评分 8.7。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">54</div><div class="bar bar-heat" style="width:54%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/993706" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_wuxian_da.jpg" alt="无限大" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">无限大</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">无限大</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android / PC</span> <span class="card-tag">1/15</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">网易开放世界新作，TapTap 预约榜前列、评分 8.5，定档 2027/1/15 首发。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">74</div><div class="bar bar-heat" style="width:74%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/383874" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_lovania.jpg" alt="代号：Lovania" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">代号：Lovania</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">代号：Lovania</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android</span> <span class="card-tag">待定</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">测试招募已开启的新作，TapTap 预约榜第 8、评分 9.4，官方上线日期待定。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">56</div><div class="bar bar-heat" style="width:56%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/775302" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+    <div class="game-card">
+      <div class="card-img">
+        <img src="covers/m_benghuai_yinyuan.jpg" alt="崩坏：因缘精灵" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="card-img-placeholder" style="display:none">崩坏：因缘精灵</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">崩坏：因缘精灵</div>
+        <div class="card-tags">
+          <span class="card-tag platform">iOS / Android / PC</span> <span class="card-tag">2027 春公测</span> <span class="card-tag ea">⏳ 即将上线</span>
+        </div>
+        <div class="card-desc">米哈游崩坏 IP 新作，已开启测试，正式公测定档 2027 年春季。TapTap 关注度高。待上线，仅列热度不评级。</div>
+        <div class="card-indices one"><div class="card-index"><div class="label">热度指数</div><div class="val" style="color:var(--accent2)">72</div><div class="bar bar-heat" style="width:72%"></div></div></div>
+        <a class="card-link" href="https://www.taptap.cn/app/753921" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 5h7v7h-2V8.4l-9.3 9.3-1.4-1.4L17.6 7H14V5z"/></svg>
+          TapTap 页面
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TOP10 ===== -->
+<section class="section" id="sec-top10">
+  <h2 class="section-title"><span class="icon">🔥</span> 年末最受期待 TOP10</h2>
+  <p class="section-sub">综合预约量、愿望单排名与社区讨论热度 · 仅列热度，暂不评级</p>
+  <div class="top10-grid">
+    <div class="top10-item">
+      <div class="top10-rank">1</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://www.taptap.cn/app/730674" target="_blank" rel="noopener">异人之下</a></div>
+        <div class="top10-meta">手游 / PC · 12/17 · 预约破 4700 万 · TapTap 7.8</div>
+      </div>
+      <div class="top10-heat">92</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">2</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://www.taptap.cn/app/776320" target="_blank" rel="noopener">星布谷地</a></div>
+        <div class="top10-meta">手游 / PC · 12/4 已上线 · 米哈游 · 下载 222 万 / 关注 272 万</div>
+      </div>
+      <div class="top10-heat">90</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">3</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://store.steampowered.com/app/2272360/" target="_blank" rel="noopener">Warhammer 40,000: Dawn of War IV</a></div>
+        <div class="top10-meta">PC · 12/3 已上线 · OC 85 · 系列时隔近十年续作</div>
+      </div>
+      <div class="top10-heat">86</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">4</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://store.steampowered.com/app/2916700/" target="_blank" rel="noopener">进击的巨人３（Attack on Titan 3）</a></div>
+        <div class="top10-meta">PC / 主机 · 12/9 · 动漫改编 3D 动作第三部</div>
+      </div>
+      <div class="top10-heat">84</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">5</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://www.taptap.cn/app/754910" target="_blank" rel="noopener">白银之城（Silver Palace）</a></div>
+        <div class="top10-meta">PC / PS5 / 手游 · 12/14 · TapTap 预约榜第 1 · 评分 8.5</div>
+      </div>
+      <div class="top10-heat">82</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">6</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://store.steampowered.com/app/4084710/" target="_blank" rel="noopener">雷曼：传奇再叙（Rayman Legends Retold）</a></div>
+        <div class="top10-meta">PC / 主机 · 12/3 已上线 · OC 85 · 经典平台跳跃重制</div>
+      </div>
+      <div class="top10-heat">80</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">7</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://store.steampowered.com/app/3384600/" target="_blank" rel="noopener">雷顿教授与蒸汽新世界（Professor Layton and the New World of Steam）</a></div>
+        <div class="top10-meta">PC / 主机 · 12/9 · LEVEL-5 益智冒险新作</div>
+      </div>
+      <div class="top10-heat">80</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">8</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://store.steampowered.com/app/2694490/" target="_blank" rel="noopener">Path of Exile 2</a></div>
+        <div class="top10-meta">PC / 主机 · 12/11 · 脱离 EA · 转免费游玩</div>
+      </div>
+      <div class="top10-heat">78</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">9</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://www.taptap.cn/app/383874" target="_blank" rel="noopener">无限大</a></div>
+        <div class="top10-meta">手游 / PC · 2027/1/15 · 网易开放世界 · TapTap 8.5</div>
+      </div>
+      <div class="top10-heat">74</div>
+    </div>
+    <div class="top10-item">
+      <div class="top10-rank">10</div>
+      <div class="top10-info">
+        <div class="top10-name"><a href="https://www.taptap.cn/app/753921" target="_blank" rel="noopener">崩坏：因缘精灵</a></div>
+        <div class="top10-meta">手游 / PC · 2027 春 · 米哈游崩坏 IP 新作</div>
+      </div>
+      <div class="top10-heat">72</div>
+    </div>
+  </div>
+</section>
+
+<footer class="page-footer">
+  <p>每周新游推荐 · 2026年12月7日 · 第24期</p>
+  <p style="margin-top:6px">数据来源：Steam 官方 API / Metacritic / OpenCritic / Game Informer / TapTap / 厂商公告</p>
+  <p style="margin-top:6px"><a href="https://tristanchan2020.github.io/weekly-games/">← 返回往期列表</a></p>
+</footer>
+
+</div>
+
+<button class="back2top" id="back2top" aria-label="回到顶部">↑</button>
+<script>
+const b=document.getElementById('back2top');
+window.addEventListener('scroll',()=>{b.classList.toggle('show',window.scrollY>600)});
+b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+const secs=[...document.querySelectorAll('.section')];
+const links=[...document.querySelectorAll('.nav-links a')];
+window.addEventListener('scroll',()=>{
+  let cur=secs[0];
+  for(const s of secs){if(window.scrollY>=s.offsetTop-90)cur=s;}
+  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur.id));
+});
+</script>
+</body>
+</html>
